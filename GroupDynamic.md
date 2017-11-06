@@ -1,0 +1,1 @@
+Due to logistic issues, the group decided to work all together from one computer at the time and do one push at the time 
